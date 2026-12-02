@@ -14,11 +14,11 @@ x install fd
 
 ## Code insight
 
-Total: **8,586** lines of code across **35** files in the top 5 languages.
+Total: **8,597** lines of code across **35** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 8,051 | 241 | 687 | 25 |
+| Rust | 8,062 | 241 | 687 | 25 |
 | Sh | 192 | 34 | 62 | 4 |
 | Svg | 160 | 1 | 1 | 2 |
 | Toml | 95 | 7 | 21 | 3 |
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v10.5.2` (2026-11-07)
-- **Last commit**: 2026-11-28
+- **Last commit**: 2026-12-02
 - **Assets in release**: 23
 
 ## Popularity
 
-- **Stars**: 45,318 · **Forks**: 1,411 · **Open issues**: 1,016 · **Contributors**: 229
+- **Stars**: 45,367 · **Forks**: 1,413 · **Open issues**: 1,017 · **Contributors**: 229
 
 ## Totals (cumulative)
 
-- **Releases**: 47 · **Merged PRs**: 837 · **Open PRs**: 76 · **Closed issues**: 886 · **Open issues**: 130 · **Commits**: 2140
+- **Releases**: 47 · **Merged PRs**: 841 · **Open PRs**: 72 · **Closed issues**: 886 · **Open issues**: 131 · **Commits**: 2148
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 2 | 9 | 17 | 5 | 3 | 11 |
-| last60d | 2026-10-02 | 2 | 33 | 23 | 17 | 8 | 46 |
-| 90d | 2026-09-02 | 2 | 45 | 28 | 21 | 10 | 63 |
-| last180d | 2026-06-04 | 3 | 85 | 43 | 32 | 12 | 106 |
-| 360d | 2025-12-06 | 6 | 144 | 56 | 57 | 19 | 203 |
-| last720d | 2024-12-11 | 7 | 236 | 68 | 105 | 46 | 549 |
+| 30d | 2026-11-02 | 2 | 13 | 13 | 4 | 4 | 15 |
+| last60d | 2026-10-03 | 2 | 37 | 19 | 17 | 9 | 50 |
+| 90d | 2026-09-03 | 2 | 49 | 24 | 21 | 11 | 67 |
+| last180d | 2026-06-05 | 3 | 89 | 39 | 32 | 13 | 110 |
+| 360d | 2025-12-07 | 6 | 148 | 52 | 57 | 20 | 207 |
+| last720d | 2024-12-12 | 7 | 240 | 64 | 105 | 47 | 557 |
 
 ## Release assets
 
@@ -101,4 +101,4 @@ Install metadata for fd lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T18:11:01Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T22:00:09Z._
